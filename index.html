@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторна робота 7</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css">
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://code.jquery.com/ui/1.13.2/jquery-ui.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <h1>Лабораторна робота 7</h1>
+
+    <h2>Досьє на Алтая</h2>
+    <div id="accordion">
+      <h3>Хто такий Алтай?</h3>
+      <div>
+        <p>Алтай – це мій дурний пес. У нього є неймовірна серія фотографій, тож я часто експлуатую їх, особливо коли не знаю, на яку тему робити сайт.</p>
+      </div>
+      <h3>Алтай Злючий</h3>
+      <div>
+        <p>Жоден собака не постраждав під час зйомок.</p>
+      </div>
+      <h3>Терорист</h3>
+      <div>
+        <p>Не жалійте його, він тероризує нас усіх.</p>
+      </div>
+    </div>
+
+    <h2>Оберіть дату наступної зйомки</h2>
+    <input type="text" id="datepicker">
+
+    <h2>Факти про Алтая</h2>
+    <div id="tabs">
+      <ul>
+        <li><a href="#tab-1">Характер</a></li>
+        <li><a href="#tab-2">Хобі</a></li>
+      </ul>
+      <div id="tab-1">
+        <p>Характер – дурний, інфантильний. Навичка акторської майстерності – на високому рівні.</p>
+      </div>
+      <div id="tab-2">
+        <p>Головне хобі – розводити драму.</p>
+      </div>
+    </div>
+
+    <h2>Галерея</h2>
+    <div class="owl-carousel owl-theme">
+        <div class="item"><img src="image/altai1.jpg" alt="Алтай Злючий"></div>
+        <div class="item"><img src="image/altai2.jpg" alt="Алтай Сонний"></div>
+        <div class="item"><img src="image/altai3.jpg" alt="Алтай у Засідці"></div>
+        <div class="item"><img src="image/altai4.jpg" alt="Алтай Сумнівний"></div>
+        <div class="item"><img src="image/altai5.jpg" alt="Алтай в Коробці"></div>
+        <div class="item"><img src="image/altai6.jpg" alt="Алтай Вимагає Їжу"></div>
+    </div>
+
+    <h2>Оцініть рівень злючості Алтая (0-100)</h2>
+    <div id="slider-container">
+        <p>
+            <label for="amount">Рівень злючості:</label>
+            <input type="text" id="amount" readonly>
+        </p>
+        <div id="slider"></div>
+    </div>
+
+</body>
+</html>
